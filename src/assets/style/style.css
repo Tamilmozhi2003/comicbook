@@ -1,0 +1,225 @@
+.marquee-container {
+  width: 100%;
+  overflow: hidden;
+  background: #ffe600;
+  padding: 10px 0;
+  position: relative;
+}
+
+.marquee-content {
+  display: inline-block;
+  white-space: nowrap;
+  font-weight: bold;
+  color: black;
+  font-size: 16px;
+  padding-left: 100%;
+}
+.feature-card {
+  background: #f5f3ea;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+/* HOVER EFFECT */
+.feature-card:hover {
+  border: 2px solid #000;
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+/* ICON STYLE */
+.feature-card i {
+  color: #555;
+}
+
+
+    .deal-card {
+      transition: 0.3s;
+      border-radius: 12px;
+    }
+
+    .deal-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    }
+
+    .coupon-box {
+      border: 2px dashed #000;
+      padding: 10px;
+      font-weight: bold;
+      background: #fff3cd;
+      display: inline-block;
+      border-radius: 8px;
+    }
+
+    .banner {
+      background: linear-gradient(45deg, #ff0000, #ff9900);
+      color: white;
+      padding: 40px;
+      border-radius: 10px;
+    }
+ .contact-header {
+  background: linear-gradient(45deg, #ff0000, #ff9900);
+  color: white;
+  padding: 50px;
+  text-align: center;
+}
+
+/* CARD STYLE */
+.contact-card {
+  border-radius: 15px;
+  transition: 0.3s;
+  background: white;
+}
+
+.contact-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* ICON STYLE */
+.icon-box {
+  font-size: 30px;
+  color: #ff0000;
+}
+
+/* FORM */
+.form-control {
+  border-radius: 10px;
+}
+
+.btn-comic {
+  background: #ff0000;
+  color: white;
+  font-weight: bold;
+  border-radius: 10px;
+}
+
+.btn-comic:hover {
+  background: black;
+  color: #fff;
+}
+.feature-card {
+  background: #f8f9fa;
+  border-radius: 12px;
+  transition: all 0.4s ease;
+  cursor: pointer;
+  border: 1px solid transparent;
+}
+
+/* ICON STYLE */
+.feature-card i {
+  color: #555;
+  transition: 0.3s;
+}
+
+/* 🔥 HOVER EFFECT */
+.feature-card:hover {
+  background: #67c6a2; /* comic yellow */
+  transform: rotate(-3deg) scale(1.05);
+  border: 2px solid #000;
+  box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+}
+
+/* TEXT CHANGE */
+.feature-card:hover h6,
+.feature-card:hover p {
+  color: #000;
+}
+
+/* ICON HOVER */
+.feature-card:hover i {
+  color: red;
+  transform: scale(1.2) rotate(10deg);
+}
+.footer-link {
+  color: #ccc;
+  text-decoration: none;
+  display: block;
+  margin-bottom: 8px;
+  transition: 0.3s;
+}
+
+.footer-link:hover {
+  color: #ffc107;
+  padding-left: 5px;
+}
+
+/* INPUT STYLE */
+footer input {
+  border-radius: 8px;
+}
+
+/* BUTTON HOVER */
+footer .btn-warning:hover {
+  background: #ff9800;
+  color: #000;
+}
+.card {
+  border-radius: 15px;
+  transition: all 0.4s ease;
+  cursor: pointer;
+  background: #ffffff;
+}
+
+/* 🔥 HOVER EFFECT */
+.card:hover {
+  background: linear-gradient(135deg, #74ddee, #d13fa8); /* comic yellow */
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.2);
+}
+
+/* TEXT COLOR CHANGE */
+.card:hover h5,
+.card:hover p {
+  color: #000;
+}
+
+/* STAR COLOR */
+.card:hover .text-warning {
+  color: #ff0000 !important;
+}
+
+/* IMAGE BORDER EFFECT */
+.card:hover img {
+  border: 3px solid #000;
+  transform: scale(1.1);
+  transition: 0.3s;
+}
+/* Mobile view improvements */
+@media (max-width: 576px) {
+  footer {
+    text-align: center;
+  }
+
+  footer .row > div {
+    margin-bottom: 1rem;
+  }
+
+  footer h4,
+  footer h6 {
+    margin-bottom: 8px;
+  }
+
+  footer ul {
+    padding-left: 0;
+  }
+
+  footer ul li {
+    margin-bottom: 6px;
+  }
+
+  footer .d-flex {
+    justify-content: center;
+  }
+
+  footer .fs-5 {
+    font-size: 20px;
+    padding: 6px;
+  }
+
+  footer p {
+    margin-bottom: 6px;
+  }
+}
